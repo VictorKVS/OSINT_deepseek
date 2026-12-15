@@ -21,7 +21,7 @@
 
 ## Связанные документы
 
-- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.5](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Рынок и потребности OSF-PM-01/03](market.md)
 - [Конкуренты OSF-PM-04](competitors.md)
@@ -44,3 +44,9 @@
 - [YouTube API: videos.list](https://developers.google.com/youtube/data/reference/rest/v3/videos/list), [изменения](https://developers.google.com/youtube/data/revision_history), [Analytics](https://developers.google.com/youtube/analytics/reference/reports/query), [политика](https://developers.google.com/youtube/terms/developer-policies), [производные метрики](https://developers.google.com/youtube/terms/derived-metrics-policy).
 - [vidIQ](https://vidiq.com/features/outliers/) и [Semrush](https://de.semrush.com/solutions/analyze-competitors-market/) — описания функциональности поставщиками.
 - [Связь источников с решениями](commercial-intelligence.md).
+
+## Источники для исследований физических лиц
+
+- [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) — верификация цифровых доказательств.
+- [W3C PROV-O](https://www.w3.org/TR/prov-o/) — происхождение данных.
+- [Регламент ЕС 2016/679, ст. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) — принципы обработки данных в применимых случаях. [Связь с требованиями](person-intelligence.md).

@@ -8,7 +8,7 @@
 
 ## Реестр
 
-- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.5](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Рынок и потребности OSF-PM-01/03](market.md)
 - [Конкуренты OSF-PM-04](competitors.md)
@@ -40,3 +40,8 @@
 - [OSF-CI-001 — требования и метод](commercial-intelligence.md)
 - [OSF-CI-TEST-001 — квалификация](commercial-tests.md)
 - [Раздел портала](https://osint-factory-research.cocmosxx2.chatgpt.site/#commercial)
+
+## Физические лица и концепция v0.5
+
+- [OSF-PI-001 — требования к исследованиям физических лиц](person-intelligence.md)
+- [Раздел портала](https://osint-factory-research.cocmosxx2.chatgpt.site/#person)

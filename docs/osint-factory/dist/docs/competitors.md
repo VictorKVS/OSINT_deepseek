@@ -40,7 +40,7 @@
 
 ## Связанные документы
 
-- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.5](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Рынок и потребности OSF-PM-01/03](market.md)
 - [TAM / SAM / SOM OSF-PM-06](market-size.md)

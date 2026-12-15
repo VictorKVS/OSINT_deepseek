@@ -26,6 +26,8 @@ This repository is evolving from the original `OSINT_deepseek` prototype into th
 
 ## Product Manager — исследования и бизнес-обоснование
 
+**[CyberED / Сайберус — профессиональный остов аналитического центра](https://github.com/VictorKVS/OSINT_deepseek/tree/docs/osint-factory-product-research-v0.1/docs/osint-factory/research/cybered)** — исследование открытой программы TI, корпоративных форматов и публичных стандартов; проект организационной модели, архитектурной привязки, учебного полигона и профилей corporate/public-sector. Не утверждённые требования, не факт внедрения CyberED государственной OSINT-системы и не готовность OSF.
+
 **[Опросные листы OSINT Factory — 12 форм](https://github.com/VictorKVS/OSINT_deepseek/tree/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/interviews)** — первичное исследование PM-01/02/07/08: общий, 10 предметных и покупатель; 76 карточек возможностей, связаны со всеми 67 ID ТЗ. Запросы клиента на изменение/дополнение и критерии пилота фиксируются по методике. Анкеты подготовлены; реальные интервью ещё не проведены.
 
 **[Академический альбом PM-01…15 v1.0](https://github.com/VictorKVS/OSINT_deepseek/tree/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/academic)** — полный комплект по книгам, ГОСТ и опубликованным данным: 15 разделов, библиография, воспроизводимые WBS и финансовая модель с 3 сценариями. Документы подготовлены, интервью/испытания/покупательское подтверждение не завершены. Оценка M1+M2 — 2 263 622 ₽ (сценарий, не утверждённые расходы); не стоимость полной промышленной системы.

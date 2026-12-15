@@ -81,3 +81,7 @@ GO к продолжению Discovery; отсутствует обоснова�
 ## Системное ТЗ
 
 [OSF-TZ-001 v1.0](technical-specification.md) — общие требования платформы, [RTM](requirements-traceability.csv), [план приёмки](acceptance-plan.md). Предметные документы уточняют требования соответствующего контура; при конфликте требуется согласование и версия.
+
+## Профессиональный остов CTI / OSINT-центра
+
+[OSF-CYBERED-001](../../research/cybered/README.md): публичная модель компетенций, цикл аналитики, раздельные режимы TEAM, CORPORATE и PUBLIC-SECTOR, отдельный LAB. [Сценарии квалификации](../../research/cybered/04-qualification.md) · [CR-кандидаты](../../research/cybered/05-requirement-candidates.md). Перед расширением M3/M4 — обследование, оценка применимости НПА, ADR OpenCTI, отдельная WBS и согласование ТЗ/RTM; M1/M2 не расширяются автоматически.

@@ -12,3 +12,5 @@
 @media(max-width:720px){.ci-banner,.ci-form,.ci-source-grid{grid-template-columns:1fr}.ci-chart-row{grid-template-columns:minmax(100px,1fr) 1fr 60px;gap:8px}.ci-chart-row span,.ci-chart-row strong{font-size:13px}}
 .arsChoice{width:20px;height:20px;min-width:20px;cursor:pointer;accent-color:#087f78;vertical-align:middle}
 .arsChoice:focus-visible{outline:2px solid #087f78;outline-offset:3px}
+
+.tz-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.tz-toc button{text-align:left;white-space:normal;line-height:1.35}.tz-doc{scroll-margin-top:85px}.tz-doc .card h2{margin-bottom:20px}.tz-doc .card h3{margin-top:24px}.tz-doc .card p{line-height:1.65;overflow-wrap:anywhere}.tz-doc .table td{vertical-align:top;min-width:80px}.tz-doc .tablewrap{margin:18px 0}.tz-doc .table th:first-child{min-width:115px}.tz-doc .table td:nth-child(2){min-width:230px}.tz-doc .table td:nth-child(3){min-width:200px}

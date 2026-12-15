@@ -1,5 +1,7 @@
 # Техническое задание: FATHER OSINT Agent v1
 
+**Область применения с 15.12.2026:** данный документ остаётся действующим контрактом DEV-компонента сбора материалов FATHER. Системное ТЗ расширенной платформы — [OSF-TZ-001 v1.0](osint-factory/dist/docs/technical-specification.md), проект для согласования; прежние 13 AC и семантика MaterialPackage не отменяются.
+
 **Status:** REQUIREMENTS REVIEWED / STAGE 06 SEMANTIC REMEDIATION APPLIED  
 **Implementation status:** DEV baseline verified on clean CI; production integrations remain out of scope.
 

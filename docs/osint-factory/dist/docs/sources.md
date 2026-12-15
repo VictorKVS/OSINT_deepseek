@@ -57,3 +57,11 @@
 - [Python subprocess](https://docs.python.org/3/library/subprocess.html).
 - [OWASP SSRF](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html), [Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet).
 - [Реестр 35 кандидатов с официальными указателями](tool-arsenal.csv), [метод и ограничения](tool-arsenal.md).
+
+## Источники ТЗ
+
+- [ГОСТ 34.602-2020](https://protect.gost.ru/gost/details/5876f733-ee91-431a-8cb6-9e02ea2436ac) — структура ТЗ на АС.
+- [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) — инженерия требований.
+- [PRISMA 2020](https://doi.org/10.1136/bmj.n71) — прозрачность отбора научных публикаций.
+- [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) — безопасная разработка, управление рисками ИИ.
+- [ТЗ](technical-specification.md) содержит ссылки по месту требований.

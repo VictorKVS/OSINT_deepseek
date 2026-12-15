@@ -28,9 +28,10 @@ subprocess.run(['python','make_market_docs.py'],check=True)
 subprocess.run(['python','make_commercial_docs.py'],check=True)
 subprocess.run(['python','make_person_docs.py'],check=True)
 subprocess.run(['python','make_arsenal_docs.py'],check=True)
+subprocess.run(['python','make_tz_docs.py'],check=True)
 with zipfile.ZipFile(p/'OSINT_FACTORY_PROJECT.zip','w',zipfile.ZIP_DEFLATED) as z:
  for f in Path('dist').rglob('*'):
   if f.is_file() and f.suffix!='.zip':z.write(f, f)
- for f in [Path('make_assets.py'),Path('make_docs.py'),Path('make_market_docs.py'),Path('make_commercial_docs.py'),Path('make_person_docs.py'),Path('make_arsenal_docs.py'),Path('README.md'),Path('TEST_REPORT.md'),Path('test_commercial.js'),Path('test_arsenal.js')]:z.write(f,f.name)
+ for f in [Path('make_assets.py'),Path('make_docs.py'),Path('make_market_docs.py'),Path('make_commercial_docs.py'),Path('make_person_docs.py'),Path('make_arsenal_docs.py'),Path('make_tz_docs.py'),Path('test_tz.py'),Path('README.md'),Path('TEST_REPORT.md'),Path('test_commercial.js'),Path('test_arsenal.js')]:z.write(f,f.name)
 
  for f in Path('content').glob('*.md'):z.write(f,f)

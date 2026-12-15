@@ -10,6 +10,20 @@
 
 This repository is evolving from the original `OSINT_deepseek` prototype into the first practical worker of the FATHER ecosystem: an OSINT supplier for the Knowledge Factory.
 
+## OSINT Factory — техническое задание / Product Specification
+
+**OSINT Factory** — проект универсальной защищённой интеллектуальной платформы поиска, исследования и доказательного анализа информации. Её задача — преобразовать исследовательский запрос в структурированный отчёт с проверяемыми источниками и, при наличии разрешения, передать знания в ALINA / FATHER.
+
+Целевые сценарии: коммерческие исследования и анализ конкурентов, научно-технический и нормативный поиск, корпоративная аналитика, правомерная проверка публичных профессиональных сведений о физических лицах, CTI / Digital Risk Protection. Единый арсенал подключаемых OSINT-инструментов, API и изолированных Linux-исполнителей — 35 кандидатов, с обязательной квалификацией каждого подключения.
+
+**ТЗ OSF-TZ-001 v1.0:** 53 функциональных и 14 нефункциональных требований, 10 логических компонентов, 67 критериев приёмки, 10 сквозных сценариев и этапы зрелости M0–M4. Методическая основа — ГОСТ 34.602-2020 и ISO/IEC/IEEE 29148:2018.
+
+- **[Полное техническое задание OSF-TZ-001 v1.0](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/technical-specification.md)**
+- [Матрица требований и критериев приёмки (RTM)](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/requirements-traceability.csv) · [План приёмки](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/acceptance-plan.md)
+- [Инженерный портал OSINT Factory](https://osint-factory-research.cocmosxx2.chatgpt.site/#tz) · [Комплект документации](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/README.md)
+
+**Статус:** проект для согласования (Discovery), не промышленная готовность. ТЗ целевой платформы не заменяет утверждённые контракты и контрольные ворота существующего DEV-агента; его M5 Telegram Radar — отдельная линия развития.
+
 ## Mission
 
 The OSINT worker does **not** decide what is true and does **not** publish knowledge by itself. It receives a research task, finds and preserves materials, records provenance and returns evidence to Analyst.

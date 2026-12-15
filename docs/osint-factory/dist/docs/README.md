@@ -26,3 +26,11 @@
 - [Допущения финансов](financial-assumptions.csv)
 
 Ссылки на внешние публикации не заменяют архивные копии; SHA-256 материалов источников не вычислялись. Собственные схемы иллюстрируют концепцию. Не заявляется эксплуатационная готовность системы.
+
+## Второй срез продуктового исследования
+
+- [Сегментация покупателей](segments.md)
+- [12 карточек закупок и цены](procurement.md)
+- [procurement.csv](procurement.csv) · [segment-assumptions.csv](segment-assumptions.csv)
+- [Интерактивный раздел](https://osint-factory-research.cocmosxx2.chatgpt.site/#procurement)
+

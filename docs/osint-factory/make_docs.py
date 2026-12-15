@@ -24,7 +24,8 @@ makecsv('vacancies.csv',['ID','Работодатель','Роль','Сегме�
 makecsv('competitors.csv',['Продукт','Класс','Тариф','Функция','URL','Статус'],d['competitors'])
 makecsv('sources.csv',['ID','Тип','Автор','Название','Идентификатор','URL','Применение','Раздел'],d['sources'])
 makecsv('financial-assumptions.csv',['Параметр','База','Единица','Статус'],[['clients',30,'клиенты','гипотеза'],['price',7000,'₽/мес','гипотеза'],['fixed',80000,'₽/мес','гипотеза'],['variable',1000,'₽/клиент','гипотеза'],['dev',1200000,'₽','гипотеза'],['potential',10000,'организации','гипотеза'],['annual',120000,'₽/год','гипотеза'],['access',20,'%','гипотеза'],['share',2,'%','гипотеза']])
+subprocess.run(['python','make_market_docs.py'],check=True)
 with zipfile.ZipFile(p/'OSINT_FACTORY_PROJECT.zip','w',zipfile.ZIP_DEFLATED) as z:
  for f in Path('dist').rglob('*'):
   if f.is_file() and f.suffix!='.zip':z.write(f, f)
- for f in [Path('make_assets.py'),Path('make_docs.py')]:z.write(f,f.name)
+ for f in [Path('make_assets.py'),Path('make_docs.py'),Path('make_market_docs.py'),Path('README.md'),Path('TEST_REPORT.md')]:z.write(f,f.name)

@@ -24,6 +24,18 @@ This repository is evolving from the original `OSINT_deepseek` prototype into th
 
 **Статус:** проект для согласования (Discovery), не промышленная готовность. ТЗ целевой платформы не заменяет утверждённые контракты и контрольные ворота существующего DEV-агента; его M5 Telegram Radar — отдельная линия развития.
 
+## Product Manager — исследования и бизнес-обоснование
+
+Ведём отдельный контур **Product Discovery**: проблемы пользователей, сегменты, рынок труда, закупки, конкуренты, технологии, экономика, риски и решение GO / PIVOT / NO-GO.
+
+- **[README продуктового менеджера — все 15 направлений PM](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/README.md)** · [Ревизия исследований и доказательств](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/research-review-2026-12-15.md) · [План следующего Discovery и пилота](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/discovery-plan.md).
+- [Рынок и вакансии](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/market.md) — 12 публикаций, 6 с числовыми вилками; пример потребности — OSINT-аналитик Fintech, 180–250 тыс. ₽/мес.[^pm-vacancy]
+- [Сегменты](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/segments.md) · [Закупки](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/procurement.md) — 10 договорных карточек смежных систем из 12 записей, 9 240 835 ₽ суммарно; это вторичные сведения, не оплаченные продажи OSINT Factory.[^pm-procurement] [TAM / SAM / SOM](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/market-size.md) — сценарии, не подтверждённый размер рынка.[^pm-population]
+- [25 аналогов](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/competitors.md) · [Коммерческая разведка](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/commercial-intelligence.md) · [Технологический арсенал](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/tool-arsenal.md) · [Экономика](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/economy.md) · [Реестр источников](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/sources.md). Тарифы и методика оценки затрат проверяются по первичным источникам; конкурентное превосходство не доказано.[^pm-prices][^pm-cost]
+- [Инженерный исследовательский портал](https://osint-factory-research.cocmosxx2.chatgpt.site) · [Контракт целевой платформы](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/technical-specification.md).
+
+**Решение на 15.12.2026:** GO к продолжению Discovery и ограниченному научно-инженерному пилоту ALINA; промышленная инвестиция не обоснована. Научная опора качества RAG — исследование ICIS 2025, не доказательство клиентского спроса.[^pm-science]
+
 ## Mission
 
 The OSINT worker does **not** decide what is true and does **not** publish knowledge by itself. It receives a research task, finds and preserves materials, records provenance and returns evidence to Analyst.
@@ -262,3 +274,10 @@ Before modifying the frozen baseline or adding a file, service, database, agent 
 11. Does the implementation remain reusable rather than embedding one product's domain logic into the core?
 
 If these questions have no clear answers, the change is not implementation-ready.
+
+[^pm-vacancy]: [Finder, Платежное Решение, публикация от 27.10.2026](https://finder.work/vacancies/37397520) — опубликованная зарплатная вилка; не бюджет закупки ПО. Прямая карточка hh.ru в этой ревизии недоступна.
+[^pm-procurement]: [СПАРК + СКАН, договор 1 537 200 ₽](https://zakupki.kontur.ru/D57707448255260001290000), [eLIBRARY.RU, договор 867 000 ₽](https://zakupki.kontur.ru/D87714086422260016910000) — карточки агрегатора; [полные 12 записей и расчёт](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/procurement.md). Первичные документы ЕИС и исполнение не подтверждены.
+[^pm-population]: [Банк России, банковский сектор на 01.12.2026](https://www.cbr.ru/banking_sector/) — 301 банк и 57 НКО; [ИСИЭЗ НИУ ВШЭ, итоги 2025](https://issek.hse.ru/news/1197609579.html) — ≈4,3 тыс. крупных/средних организаций НИОКР. Это генеральные совокупности, не покупатели.
+[^pm-prices]: Внешние тарифы, срез 15.12.2026: [Maltego](https://www.maltego.com/pricing/), [Elicit](https://elicit.com/pricing), [Perplexity Pro для личного использования](https://www.perplexity.ai/pro), [Consensus](https://help.consensus.app/en/articles/10087865-subscription-plans). Тарифы разных сегментов не эквивалентны.
+[^pm-cost]: [GAO-20-195G, Cost Estimating and Assessment Guide](https://www.gao.gov/products/gao-20-195g) — WBS, допущения, риски и фактические затраты; [Tavily Pricing](https://www.tavily.com/pricing) — пример стоимости API, не полной себестоимости OSINT Factory.
+[^pm-science]: Müller et al., [Data Quality Challenges in Retrieval-Augmented Generation, ICIS 2025](https://publikationen.bibliothek.kit.edu/en/1000185403) — 16 интервью и 15 измерений качества; полезность раннего контроля данных, не измерение эффекта нашего продукта.

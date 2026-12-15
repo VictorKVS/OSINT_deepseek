@@ -8,7 +8,7 @@
 
 ## Реестр
 
-- [Паспорт идеи OSF-IDEA-001 v0.3](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Рынок и потребности OSF-PM-01/03](market.md)
 - [Конкуренты OSF-PM-04](competitors.md)
@@ -34,3 +34,9 @@
 - [procurement.csv](procurement.csv) · [segment-assumptions.csv](segment-assumptions.csv)
 - [Интерактивный раздел](https://osint-factory-research.cocmosxx2.chatgpt.site/#procurement)
 
+
+## Коммерческая разведка
+
+- [OSF-CI-001 — требования и метод](commercial-intelligence.md)
+- [OSF-CI-TEST-001 — квалификация](commercial-tests.md)
+- [Раздел портала](https://osint-factory-research.cocmosxx2.chatgpt.site/#commercial)

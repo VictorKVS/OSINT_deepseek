@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict');
+const {ciVelocity,ciWindow,ciBreakout}=require('./dist/commercial.js');
+assert.equal(ciVelocity(6000,12000),250);
+assert.equal(ciVelocity(12000,30000),750);
+assert.equal(ciVelocity(5000,7000),2000/24);
+assert.equal(ciVelocity(30000,34000),4000/24);
+assert.equal(ciVelocity(null,3000),null);
+assert.equal(ciVelocity(5000,3000),null);
+assert.equal(ciVelocity(1,2,0),null);
+assert.equal(ciBreakout(750,[100,200,300]),null);
+assert.equal(ciBreakout(750,[0,0,0,1,2]),null);
+assert.equal(ciBreakout(750,[100,200,250,300,400]),3);
+assert.match(ciWindow(5,7),/Риск/);
+assert.match(ciWindow(7,7),/Без запаса/);
+assert.match(ciWindow(7,5),/2 дн/);
+assert.equal(ciWindow(0,5),'Недостаточно данных');
+console.log('14 assertions PASS; synthetic velocity, cohort guard and opportunity window');

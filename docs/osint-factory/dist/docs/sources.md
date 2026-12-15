@@ -21,7 +21,7 @@
 
 ## Связанные документы
 
-- [Паспорт идеи OSF-IDEA-001 v0.3](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Рынок и потребности OSF-PM-01/03](market.md)
 - [Конкуренты OSF-PM-04](competitors.md)
@@ -36,3 +36,11 @@
 - [ИСИЭЗ НИУ ВШЭ — итоги 2025 года](https://issek.hse.ru/news/1197609579.html) (около 8,7 тыс. выполняющих НИОКР организаций, около 4,3 тыс. крупных и средних).
 - [Реестр закупок](procurement.md): все 12 карточек опубликованных сумм с типами и ограничениями.
 
+
+## Источники коммерческого контура
+
+- [Szabo & Huberman — Predicting the popularity of online content](https://arxiv.org/abs/0811.0405) (научная опора для временных рядов, не валидирует проектные пороги).
+- [Google Trends: методология](https://support.google.com/trends/answer/4365533).
+- [YouTube API: videos.list](https://developers.google.com/youtube/data/reference/rest/v3/videos/list), [изменения](https://developers.google.com/youtube/data/revision_history), [Analytics](https://developers.google.com/youtube/analytics/reference/reports/query), [политика](https://developers.google.com/youtube/terms/developer-policies), [производные метрики](https://developers.google.com/youtube/terms/derived-metrics-policy).
+- [vidIQ](https://vidiq.com/features/outliers/) и [Semrush](https://de.semrush.com/solutions/analyze-competitors-market/) — описания функциональности поставщиками.
+- [Связь источников с решениями](commercial-intelligence.md).

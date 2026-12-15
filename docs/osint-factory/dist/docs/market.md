@@ -27,7 +27,7 @@
 
 ## Связанные документы
 
-- [Паспорт идеи OSF-IDEA-001 v0.3](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Конкуренты OSF-PM-04](competitors.md)
 - [TAM / SAM / SOM OSF-PM-06](market-size.md)

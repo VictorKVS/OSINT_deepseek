@@ -2,7 +2,7 @@ import json,csv,zipfile,hashlib,subprocess
 from pathlib import Path
 d=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');let d=fs.readFileSync('dist/data.js','utf8');console.log(JSON.stringify(vm.runInNewContext(d+';({jobs,competitors,sources,categories,directions,lifecycle,pm})')))"]));p=Path('dist/docs')
 portal='https://osint-factory-research.cocmosxx2.chatgpt.site'
-files={'idea.md':'Паспорт идеи OSF-IDEA-001 v0.3','evidence-standard.md':'Регламент доказательности OSF-REG-001','market.md':'Рынок и потребности OSF-PM-01/03','competitors.md':'Конкуренты OSF-PM-04','market-size.md':'TAM / SAM / SOM OSF-PM-06','economy.md':'Финансовая модель OSF-PM-09/12','roadmap.md':'Инженерный план','sources.md':'Научные источники и реестр доказательств','diary.md':'Дневник разработчика'}
+files={'idea.md':'Паспорт идеи OSF-IDEA-001 v0.4','evidence-standard.md':'Регламент доказательности OSF-REG-001','market.md':'Рынок и потребности OSF-PM-01/03','competitors.md':'Конкуренты OSF-PM-04','market-size.md':'TAM / SAM / SOM OSF-PM-06','economy.md':'Финансовая модель OSF-PM-09/12','roadmap.md':'Инженерный план','sources.md':'Научные источники и реестр доказательств','diary.md':'Дневник разработчика'}
 def write(name,body):
  (p/name).write_text('# '+files[name]+'\n\n**Дата:** 15.12.2026 · **Статус:** проект / исследование.\n\n[Индекс документов](README.md) · [Интерактивный портал]('+portal+')\n\n'+body+'\n\n## Связанные документы\n\n'+'\n'.join('- ['+v+']('+k+')' for k,v in files.items() if k!=name)+'\n',encoding='utf-8')
 def table(h,rows):
@@ -25,7 +25,10 @@ makecsv('competitors.csv',['Продукт','Класс','Тариф','Функ�
 makecsv('sources.csv',['ID','Тип','Автор','Название','Идентификатор','URL','Применение','Раздел'],d['sources'])
 makecsv('financial-assumptions.csv',['Параметр','База','Единица','Статус'],[['clients',30,'клиенты','гипотеза'],['price',7000,'₽/мес','гипотеза'],['fixed',80000,'₽/мес','гипотеза'],['variable',1000,'₽/клиент','гипотеза'],['dev',1200000,'₽','гипотеза'],['potential',10000,'организации','гипотеза'],['annual',120000,'₽/год','гипотеза'],['access',20,'%','гипотеза'],['share',2,'%','гипотеза']])
 subprocess.run(['python','make_market_docs.py'],check=True)
+subprocess.run(['python','make_commercial_docs.py'],check=True)
 with zipfile.ZipFile(p/'OSINT_FACTORY_PROJECT.zip','w',zipfile.ZIP_DEFLATED) as z:
  for f in Path('dist').rglob('*'):
   if f.is_file() and f.suffix!='.zip':z.write(f, f)
- for f in [Path('make_assets.py'),Path('make_docs.py'),Path('make_market_docs.py'),Path('README.md'),Path('TEST_REPORT.md')]:z.write(f,f.name)
+ for f in [Path('make_assets.py'),Path('make_docs.py'),Path('make_market_docs.py'),Path('make_commercial_docs.py'),Path('README.md'),Path('TEST_REPORT.md'),Path('test_commercial.js')]:z.write(f,f.name)
+
+ for f in Path('content').glob('*.md'):z.write(f,f)

@@ -40,7 +40,7 @@
 
 ## Связанные документы
 
-- [Паспорт идеи OSF-IDEA-001 v0.3](idea.md)
+- [Паспорт идеи OSF-IDEA-001 v0.4](idea.md)
 - [Регламент доказательности OSF-REG-001](evidence-standard.md)
 - [Рынок и потребности OSF-PM-01/03](market.md)
 - [TAM / SAM / SOM OSF-PM-06](market-size.md)
@@ -48,3 +48,7 @@
 - [Инженерный план](roadmap.md)
 - [Научные источники и реестр доказательств](sources.md)
 - [Дневник разработчика](diary.md)
+
+## Коммерческий контур
+
+Дополнительные прямые аналоги для отдельного сравнительного исследования: [vidIQ Outliers](https://vidiq.com/features/outliers/), [Semrush market analysis](https://de.semrush.com/solutions/analyze-competitors-market/), [Google Trends](https://support.google.com/trends/answer/4365533). Их функции заявлены поставщиками; не прибавляем к ранее проверенной выборке без ревизии. [Метод и ограничения CI](commercial-intelligence.md).

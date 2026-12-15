@@ -1,0 +1,28 @@
+# OSINT Factory — инженерное досье
+
+**15 декабря 2026. Стадия: Product Discovery.**
+
+[Портал](https://osint-factory-research.cocmosxx2.chatgpt.site) · [OSINT_deepseek](https://github.com/VictorKVS/OSINT_deepseek) · [OSINT_TRICOLOR](https://github.com/VictorKVS/OSINT_TRICOLOR) · [ALINA](https://github.com/VictorKVS/alina-knowledge-worker).
+
+![Карта источников](../assets/research-network.png)
+
+## Реестр
+
+- [Паспорт идеи OSF-IDEA-001 v0.3](idea.md)
+- [Регламент доказательности OSF-REG-001](evidence-standard.md)
+- [Рынок и потребности OSF-PM-01/03](market.md)
+- [Конкуренты OSF-PM-04](competitors.md)
+- [TAM / SAM / SOM OSF-PM-06](market-size.md)
+- [Финансовая модель OSF-PM-09/12](economy.md)
+- [Инженерный план](roadmap.md)
+- [Научные источники и реестр доказательств](sources.md)
+- [Дневник разработчика](diary.md)
+
+## Машиночитаемые данные
+
+- [Вакансии](vacancies.csv)
+- [Конкуренты](competitors.csv)
+- [Источники](sources.csv)
+- [Допущения финансов](financial-assumptions.csv)
+
+Ссылки на внешние публикации не заменяют архивные копии; SHA-256 материалов источников не вычислялись. Собственные схемы иллюстрируют концепцию. Не заявляется эксплуатационная готовность системы.

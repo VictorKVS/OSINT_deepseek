@@ -1,0 +1,2 @@
+# OSINT Factory — research portal
+Открыть `dist/index.html` локально. Документы — [dist/docs/README.md](dist/docs/README.md). Графические материалы — dist/assets/. Статическая версия без backend, авторизованных источников или реального поиска. Для обновления оригинальных диаграмм: Python 3 с Pillow и DejaVu Sans; `python make_assets.py`. Для пересборки документов и архива: Node.js и Python 3, `python make_docs.py`. Исходные данные в `dist/data.js`. 

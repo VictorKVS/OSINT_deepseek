@@ -45,3 +45,10 @@
 
 - [OSF-PI-001 — требования к исследованиям физических лиц](person-intelligence.md)
 - [Раздел портала](https://osint-factory-research.cocmosxx2.chatgpt.site/#person)
+
+## Инструментальный контур
+
+- [OSF-TOOL-001 — арсенал инструментов и Linux](tool-arsenal.md)
+- [Реестр инструментов CSV](tool-arsenal.csv)
+- [План квалификации](tool-arsenal-tests.md)
+- [Портал](https://osint-factory-research.cocmosxx2.chatgpt.site/#arsenal)

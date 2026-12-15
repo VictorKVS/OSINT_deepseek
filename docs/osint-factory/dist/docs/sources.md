@@ -50,3 +50,10 @@
 - [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) — верификация цифровых доказательств.
 - [W3C PROV-O](https://www.w3.org/TR/prov-o/) — происхождение данных.
 - [Регламент ЕС 2016/679, ст. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) — принципы обработки данных в применимых случаях. [Связь с требованиями](person-intelligence.md).
+
+## Технические источники арсенала
+
+- [Docker security](https://docs.docker.com/engine/security/), [rootless](https://docs.docker.com/engine/security/rootless/), [seccomp](https://docs.docker.com/engine/security/seccomp/).
+- [Python subprocess](https://docs.python.org/3/library/subprocess.html).
+- [OWASP SSRF](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html), [Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet).
+- [Реестр 35 кандидатов с официальными указателями](tool-arsenal.csv), [метод и ограничения](tool-arsenal.md).

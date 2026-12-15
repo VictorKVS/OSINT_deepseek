@@ -26,6 +26,8 @@ This repository is evolving from the original `OSINT_deepseek` prototype into th
 
 ## Product Manager — исследования и бизнес-обоснование
 
+**[Академический альбом PM-01…15 v1.0](https://github.com/VictorKVS/OSINT_deepseek/tree/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/academic)** — полный комплект по книгам, ГОСТ и опубликованным данным: 15 разделов, библиография, воспроизводимые WBS и финансовая модель с 3 сценариями. Документы подготовлены, интервью/испытания/покупательское подтверждение не завершены. Оценка M1+M2 — 2 263 622 ₽ (сценарий, не утверждённые расходы); не стоимость полной промышленной системы.
+
 Ведём отдельный контур **Product Discovery**: проблемы пользователей, сегменты, рынок труда, закупки, конкуренты, технологии, экономика, риски и решение GO / PIVOT / NO-GO.
 
 - **[README продуктового менеджера — все 15 направлений PM](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/README.md)** · [Ревизия исследований и доказательств](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/research-review-2026-12-15.md) · [План следующего Discovery и пилота](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/discovery-plan.md).

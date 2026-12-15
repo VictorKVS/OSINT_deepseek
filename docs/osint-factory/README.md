@@ -4,3 +4,5 @@
 ## Product Manager — исследования и экономика
 
 **[README продуктового менеджера](product-manager/README.md)** — реестр PM-01…15, проверяемые источники и ссылки на исходные материалы. [Ревизия исследований 15.12.2026](product-manager/research-review-2026-12-15.md) · [План Discovery, пилота и сметы WBS](product-manager/discovery-plan.md). Статус: GO к Discovery и ограниченному пилоту, не к промышленной разработке. [Системное ТЗ](dist/docs/technical-specification.md) — проект для согласования.
+
+**[Академический альбом Product Discovery PM-01…15](product-manager/academic/README.md)** — v1.0, все 15 документов, библиография, смета и проверенная арифметика. Эмпирическая валидация предстоит.

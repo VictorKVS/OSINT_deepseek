@@ -1,5 +1,7 @@
 # OSF-CYBERED-001 — Профессиональная модель OSINT / CTI центра
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](../../README.md) · [Идея](../../dist/docs/idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Редакция 1.0 · 15.12.2026 · исследовательский остов, проект для согласования.**
 
 [Главный README](../../../../README.md) · [OSINT Factory](../../README.md) · [Product Manager](../../product-manager/README.md) · [ТЗ v1.0](../../dist/docs/technical-specification.md) · [Реестр требований и испытаний](../../dist/docs/requirements-traceability.csv) · [ALINA](https://github.com/VictorKVS/alina-knowledge-worker)
@@ -32,3 +34,10 @@ OSINT Factory — универсальный аналитический цент
 - ТЗ 1.0, текущие M0–M4 и финансовые расчёты остаются неизменными. Кандидатные требования требуют отдельного согласования, WBS/RTM и испытаний.
 
 [План интервью клиента по CTI](../../product-manager/interviews/08-cti.md) · [Арсенал](../../dist/docs/tool-arsenal.md) · [Дорожная карта](../../dist/docs/roadmap.md).
+
+
+[OSF-CYBERED-RES-001 — Исследование CyberED и экосистемы «Сайберус» →](01-research.md)
+
+---
+
+[Вернуться к разделу](../../README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

@@ -1,5 +1,7 @@
 # OSF-PM-02 — Сегментация и оценка целевого рынка v0.2
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Срез:** 15.12.2026. **Статус:** исследование, сценарные допущения.
 
 [Индекс](README.md) · [Реестр закупок](procurement.md) · [TAM/SAM/SOM](market-size.md) · [Экономика](economy.md) · [Портал](https://osint-factory-research.cocmosxx2.chatgpt.site/#procurement)
@@ -37,3 +39,7 @@ TAM = N × P; SAM = TAM × K; SOM = SAM × D. P — годовая цена, K �
 ## Решение
 
 GO к discovery и ограниченному пилоту, не GO к промышленной реализации. Стоимость разработки обосновать через WBS в соответствии с [GAO-20-195G](https://www.gao.gov/products/gao-20-195g).
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

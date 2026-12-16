@@ -1,5 +1,7 @@
 # OSF-TZ-001 — Техническое задание на создание OSINT Factory
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Редакция 1.0 (проект для согласования) · 15.12.2026 · Владелец продукта: Виктор Куличенко**
 
 [Индекс](README.md) · [Концепция](idea.md) · [Портал ТЗ](https://osint-factory-research.cocmosxx2.chatgpt.site/#tz) · [Матрица требований и испытаний](requirements-traceability.csv) · [План приёмки](acceptance-plan.md)
@@ -251,3 +253,7 @@
 ## 12. Связанные материалы
 
 [Паспорт идеи](idea.md) · [Доказательность](evidence-standard.md) · [Реестр источников](sources.md) · [Коммерческий контур](commercial-intelligence.md) · [Контур физических лиц](person-intelligence.md) · [Арсенал](tool-arsenal.md) · [Арсенал CSV](tool-arsenal.csv) · [Испытания арсенала](tool-arsenal-tests.md) · [Дорожная карта](roadmap.md) · [Дневник](diary.md) · [RTM](requirements-traceability.csv) · [План приёмки](acceptance-plan.md) · [Исходный ТЗ агента](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/OSINT_AGENT_TZ_V1.md) · [ALINA](https://github.com/VictorKVS/alina-knowledge-worker).
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

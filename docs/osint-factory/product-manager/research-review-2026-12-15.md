@@ -1,5 +1,7 @@
 # OSF-PM-REV-001 — Ревизия исследований и доказательств
 
+[Главный README](../../../README.md) · [Оглавление проекта](../NAVIGATION.md) · [К разделу](README.md) · [Идея](../dist/docs/idea.md)
+
 **Дата:** 15.12.2026 · **Версия:** 1.0 · **Статус:** аналитическая ревизия, не коммерческий due diligence.
 
 [Product Manager](README.md) · [Исходное инженерное досье](../dist/docs/README.md) · [План Discovery](discovery-plan.md) · [ТЗ](../dist/docs/technical-specification.md)
@@ -103,3 +105,7 @@ Tavily Pay As You Go $0,008/кредит (P, [тариф](https://www.tavily.com
 [^hse]: [ИСИЭЗ НИУ ВШЭ, сводные показатели науки, итоги 2025](https://issek.hse.ru/news/1197609579.html).
 [^fns]: [ФНС России, обновление реестра МСП](https://www.nalog.gov.ru/rn77/news/activities_fts/16636546/), значение в поисковом фрагменте; прямая загрузка недоступна.
 [^gao]: [GAO-20-195G](https://www.gao.gov/products/gao-20-195g), 2020.
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../NAVIGATION.md) · [На главную](../../../README.md)

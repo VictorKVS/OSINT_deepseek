@@ -1,5 +1,7 @@
 # OSF-REF-002 — Андрей Масалович и Avalanche («Лавина»)
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](../../README.md) · [Идея](../../dist/docs/idea.md) · [Product Manager](../../product-manager/README.md)
+
 **16.12.2026 · v0.1 · Product Discovery / исследовательский референс**
 
 [OSINT Factory](../../README.md) · [Product Manager](../../product-manager/README.md) · [ТЗ](../../dist/docs/technical-specification.md) · [RTM](../../dist/docs/requirements-traceability.csv) · [ALINA](https://github.com/VictorKVS/alina-knowledge-worker)
@@ -22,3 +24,10 @@ Baseline ТЗ и экономика M1/M2 не изменены. Монитор�
 ## Продуктовое развитие референса
 
 [OSF-BRI — Business Risk Intelligence](../../product-manager/business-risk-intelligence/README.md): применение принципов исследования и раннего предупреждения к бизнес-рискам. Авторство четырёх вопросов и количественные оценки не подтверждены; используем собственную модель и проверяемые академические источники.
+
+
+[01. Андрей Масалович, Avalanche и ситуационные центры →](01-research.md)
+
+---
+
+[Вернуться к разделу](../../README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

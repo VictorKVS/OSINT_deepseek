@@ -1,16 +1,72 @@
-# OSINT_deepseek / FATHER Knowledge Factory
+<div align="center">
 
-> **Status:** PROJECT / DEV / **DEV v1 BASELINE FROZEN**
->
-> **Stage 06:** ✅ COMPLETE — Verification and Repository Rationalization
->
-> **Current development:** **Stage 07 / M5 — Telegram Radar**
->
-> **Engineering rule:** **NO CODE BEFORE CONTRACT.** Requirements are reviewed first, including commercial/reuse potential and security/supply-chain impact, then architecture, acceptance tests, implementation plan, code, verification and experience capture.
+# OSINT Factory · FATHER Knowledge Factory
 
-This repository is evolving from the original `OSINT_deepseek` prototype into the first practical worker of the FATHER ecosystem: an OSINT supplier for the Knowledge Factory.
+**Защищённая универсальная поисково-аналитическая платформа**
 
-## OSINT Factory — техническое задание / Product Specification
+От исследовательского вопроса — к проверяемым фактам, обоснованным решениям и знаниям для AI-агентов.
+
+[**Описание проекта**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/README.md) · [**Идея**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/idea.md) · [**Product Manager**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/README.md) · [**Все документы**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/NAVIGATION.md) · [**ALINA**](https://github.com/VictorKVS/alina-knowledge-worker) · [**Демонстрационный портал**](https://osint-factory-research.cocmosxx2.chatgpt.site)
+
+![Концептуальная карта источников OSINT Factory](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/assets/research-network.png?raw=true)
+
+*Концептуальная карта источников; не скриншот действующей промышленной системы.*
+
+</div>
+
+---
+
+## 01 · Идея проекта
+
+OSINT Factory — интеллектуальная система доказательного поиска и исследования информации для коммерческих, научных, инженерных, нормативных, корпоративных и защитных задач. Одно ядро, разные предметные сценарии, управляемый каталог законных источников, API и квалифицируемых Linux-инструментов. Результат — структурированный отчёт с источниками, фактами, гипотезами, ограничениями и разрешённым пакетом для ALINA.
+
+**[Полный паспорт идеи OSF-IDEA-001](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/idea.md)** — проблема, миссия, потребители, концепция, ценность, пределы поиска, критерии измерения.
+
+## 02 · Product Manager — исследования и бизнес-обоснование
+
+**[Главная страница Product Manager](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/README.md)** — 15 направлений PM-01…15: потребности, ICP и рынок, аналоги, технологии, TAM/SAM/SOM, ценность, бизнес-модель, затраты, выручка, окупаемость, риски и решение.
+
+| Раздел | Содержание |
+|---|---|
+| [Академический альбом](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/academic/README.md) | 15 документов с методологией, библиографией, моделями |
+| [Опросные листы](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/interviews/README.md) | 12 форм, 76 карточек; интервью предстоят |
+| [Competitive Intelligence](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/commercial-intelligence.md) | Ниши, тренды, конкуренты, флагманы и собственные продуктовые эксперименты |
+| [Business Risk Intelligence](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/business-risk-intelligence/README.md) | PIR, наблюдение бизнес-угроз, доказательства, решения, отраслевые сценарии |
+| [Масалович / Avalanche](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/research/masalovich-avalanche/README.md) | Публичный референс ситуационно-аналитических центров, ограничения и CR |
+| [Ревизия и план Discovery](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/discovery-plan.md) | Пилот, доказательства спроса, WBS, GO/PIVOT/NO-GO |
+
+**Решение:** GO к Discovery и ограниченному пилоту. Документы подготовлены, реальные интервью, оплата, промышленная инвестиция и испытания не подтверждены.
+
+## 03 · Как связаны OSINT Factory, ALINA и FATHER
+
+```mermaid
+flowchart LR
+   A["Человек / ALINA: исследовательский вопрос"] --> B["OSINT Factory: план, разрешённый поиск, сбор"]
+   B --> C["Доказательный пакет: источники, наблюдения, версии, ограничения"]
+   C --> D["Проверка и утверждение экспертом"]
+   D --> E["ALINA: отбор знаний, RAG, промпт, контекст"]
+   E --> F["Специализированный агент"]
+   F --> G["FATHER: испытания и обратная связь"]
+   G -->|Новый пробел в знаниях| A
+```
+
+[ALINA Knowledge Studio](https://github.com/VictorKVS/alina-knowledge-worker) — отдельный связанный проект. Передача материалов проектируется через утверждённый Knowledge Gate; интеграция всей платформы пока не продемонстрирована. Ни поиск, ни LLM не утверждают достоверность самостоятельно.
+
+## 04 · Техническое задание и инженерный проект
+
+| Этап | Документы и статус |
+|---|---|
+| Системное ТЗ | [OSF-TZ-001 v1.0](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/technical-specification.md) · [RTM: 67 требований](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/requirements-traceability.csv) — проект для согласования |
+| Архитектура | [Концептуальный функциональный остов](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/research/masalovich-avalanche/02-reference-architecture.md) · [Арсенал инструментов](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/tool-arsenal.md) — не детальный утверждённый проект |
+| Реализация и испытания | [План приёмки](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/acceptance-plan.md) · [Дорожная карта](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/roadmap.md) — этапы M0–M4; промышленная квалификация впереди |
+| Контроль разработки | [Дневник](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/diary.md) · [Полное оглавление](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/NAVIGATION.md) |
+
+ТЗ: 53 FR, 14 NFR, 10 логических компонентов. M0 — текущий Discovery полной платформы. Исторический DEV v1 и M5 Telegram Radar относятся к отдельному существующему агенту.
+
+<details>
+<summary>Подробный исследовательский срез — данные, ссылки, статусы и сноски</summary>
+
+### OSINT Factory — техническое задание / Product Specification
 
 **OSINT Factory** — проект универсальной защищённой интеллектуальной платформы поиска, исследования и доказательного анализа информации. Её задача — преобразовать исследовательский запрос в структурированный отчёт с проверяемыми источниками и, при наличии разрешения, передать знания в ALINA / FATHER.
 
@@ -24,7 +80,7 @@ This repository is evolving from the original `OSINT_deepseek` prototype into th
 
 **Статус:** проект для согласования (Discovery), не промышленная готовность. ТЗ целевой платформы не заменяет утверждённые контракты и контрольные ворота существующего DEV-агента; его M5 Telegram Radar — отдельная линия развития.
 
-## Product Manager — исследования и бизнес-обоснование
+### Product Manager — исследования и бизнес-обоснование
 
 **[OSF-BRI — коммерческая разведка и раннее предупреждение бизнес-угроз](https://github.com/VictorKVS/OSINT_deepseek/tree/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/business-risk-intelligence)** — самостоятельная продуктовая линия: 10 доменов риска, PIR → индикатор → источник → проверка → решение; отраслевой пакет деревянного домостроения, 10 PIR, CSV-реестры, 6 CR, 12 планируемых испытаний и сценарная экономика. Discovery; не реализовано, baseline ТЗ/сметы не изменены.
 
@@ -45,6 +101,23 @@ This repository is evolving from the original `OSINT_deepseek` prototype into th
 - [Инженерный исследовательский портал](https://osint-factory-research.cocmosxx2.chatgpt.site) · [Контракт целевой платформы](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/technical-specification.md).
 
 **Решение на 15.12.2026:** GO к продолжению Discovery и ограниченному научно-инженерному пилоту ALINA; промышленная инвестиция не обоснована. Научная опора качества RAG — исследование ICIS 2025, не доказательство клиентского спроса.[^pm-science]
+
+
+</details>
+
+## 05 · Существующий OSINT-агент: DEV v1 и инженерный регламент
+
+> Сведения ниже сохранены из текущей документации действующей инженерной линии, не доказательства готовности всей платформы.
+
+> **Status:** PROJECT / DEV / **DEV v1 BASELINE FROZEN**
+>
+> **Stage 06:** ✅ COMPLETE — Verification and Repository Rationalization
+>
+> **Current development:** **Stage 07 / M5 — Telegram Radar**
+>
+> **Engineering rule:** **NO CODE BEFORE CONTRACT.** Requirements are reviewed first, including commercial/reuse potential and security/supply-chain impact, then architecture, acceptance tests, implementation plan, code, verification and experience capture.
+
+This repository is evolving from the original `OSINT_deepseek` prototype into the first practical worker of the FATHER ecosystem: an OSINT supplier for the Knowledge Factory.
 
 ## Mission
 

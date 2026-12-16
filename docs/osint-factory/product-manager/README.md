@@ -1,10 +1,16 @@
 # OSINT Factory · Product Manager
 
+[Главный README](../../../README.md) · [Оглавление проекта](../NAVIGATION.md) · [К разделу](../README.md) · [Идея](../dist/docs/idea.md)
+
 **OSF-PM-INDEX-001 · v1.0 · ревизия 15.12.2026 · стадия Product Discovery (M0)**
 
 [Главный README](../../../README.md) · [OSINT Factory](../README.md) · [Системное ТЗ v1.0](../dist/docs/technical-specification.md) · [Портал продукта](https://osint-factory-research.cocmosxx2.chatgpt.site) · [Ревизия](research-review-2026-12-15.md) · [План Discovery](discovery-plan.md)
 
 **Миссия продукта:** доказательный поиск и исследования для аналитиков и уполномоченных AI-агентов; единый контур, который переводит информационный запрос в проверенный структурированный результат для человека или ALINA. Научные работы обосновывают проблему перегрузки, надёжности и качества данных, но не продажи OSINT Factory.[^science]
+
+## Маршрут продуктового менеджера
+
+[Идея](../dist/docs/idea.md) → [потребности и рынок](academic/PM-01-needs.md) → [конкуренты и технологии](academic/PM-04-competitors.md) → [ценность](academic/PM-07-value.md) → [экономика](academic/PM-09-capex.md) → [риски](academic/PM-14-risks.md) → [решение](academic/PM-15-decision.md) → [проект ТЗ](../dist/docs/technical-specification.md). Для любого документа — [полное оглавление](../NAVIGATION.md), выводы уточняются по доказательствам, не по формальному проценту готовности.
 
 ## Академический комплект — 15 из 15 разделов подготовлены
 
@@ -90,3 +96,7 @@
 [^procurement]: [Контур.Закупки, СПАРК + СКАН](https://zakupki.kontur.ru/D57707448255260001290000) — 1 537 200 ₽; [eLIBRARY.RU](https://zakupki.kontur.ru/D87714086422260016910000) — 867 000 ₽. Это вторичные карточки; [первичная ЕИС](https://zakupki.gov.ru/epz/contractfz223/card/contract-info.html?reestrNumber=57707448255260001290000) недоступна через поиск. Остальные — [реестр](../dist/docs/procurement.md).
 [^population]: [Банк России](https://www.cbr.ru/banking_sector/) — 301 + 57 на 01.12.2026; [НИУ ВШЭ/ИСИЭЗ](https://issek.hse.ru/news/1197609579.html) — ≈8,7 тыс. выполняющих НИОКР организаций в 2025 г., ≈4,3 тыс. крупных/средних; впервые учтены микропредприятия. [ФНС](https://www.nalog.gov.ru/rn77/news/activities_fts/16636546/) — 6,6 млн МСП, по индексированному фрагменту; прямое открытие в этой ревизии недоступно. Не суммировать разные основания.
 [^commercial]: [vidIQ Outliers](https://vidiq.com/features/outliers/), [Semrush](https://de.semrush.com/solutions/analyze-competitors-market/), [Google Trends](https://support.google.com/trends/answer/4365533) — заявления о функциях поставщиков и методика относительного поискового интереса. [Szabo & Huberman](https://arxiv.org/abs/0811.0405) — исследование ранних сигналов популярности; не доказательство переноса модели на все платформы.
+
+---
+
+[Вернуться к разделу](../README.md) · [Полное оглавление](../NAVIGATION.md) · [На главную](../../../README.md)

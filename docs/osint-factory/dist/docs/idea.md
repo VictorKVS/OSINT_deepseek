@@ -1,5 +1,7 @@
 # Паспорт идеи OSF-IDEA-001 v0.5
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Product Manager](../../product-manager/README.md)
+
 **Дата:** 15.12.2026 · **Статус:** проект / исследование.
 
 [Индекс документов](README.md) · [Интерактивный портал](https://osint-factory-research.cocmosxx2.chatgpt.site)
@@ -7,6 +9,12 @@
 ## Проблема и основная идея
 
 Разрозненный поиск, ручное сопоставление информации и риск потери доказательств. Предлагается защищённая интеллектуальная поисково-исследовательская платформа для заданий человека и агентов: поиск, сбор, проверка, систематизация, доказательные результаты. Научная опора: [Van Puyvelde & Tabárez Rienzi, 2025](https://doi.org/10.1017/eis.2024.61), [Berkeley Protocol, 2022](https://digitallibrary.un.org/record/3973652), [Müller et al., ICIS 2025](https://publikationen.bibliothek.kit.edu/en/1000185403).
+
+## Связь с ALINA и продуктовым циклом
+
+OSINT Factory — поставщик исследовательских материалов. ALINA квалифицирует упорядоченные знания, формирует контекст, RAG и промпт агента; FATHER задаёт инженерные проверки. Интеграция — проектная, только через утверждённый Knowledge Gate. [ALINA Knowledge Studio](https://github.com/VictorKVS/alina-knowledge-worker) · [Product Manager](../../product-manager/README.md) · [Оглавление](../../NAVIGATION.md).
+
+[Business Risk Intelligence](../../product-manager/business-risk-intelligence/README.md) выделена в самостоятельную продуктовую линию: вопросы разведки, индикаторы, разрешённые источники, проверка и решение. [Competitive Intelligence](commercial-intelligence.md) остаётся направлением поиска коммерческих возможностей. Уточнение концепции 16.12.2026 не меняет утверждаемый baseline ТЗ.
 
 ## Режимы
 
@@ -87,3 +95,7 @@ OSINT Factory — универсальная поисково-исследова
 ## Системное ТЗ
 
 [OSF-TZ-001 v1.0](technical-specification.md) — общие требования платформы, [RTM](requirements-traceability.csv), [план приёмки](acceptance-plan.md). Предметные документы уточняют требования соответствующего контура; при конфликте требуется согласование и версия.
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

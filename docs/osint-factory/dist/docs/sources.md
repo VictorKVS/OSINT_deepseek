@@ -1,5 +1,7 @@
 # Научные источники и реестр доказательств
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Дата:** 15.12.2026 · **Статус:** проект / исследование.
 
 [Индекс документов](README.md) · [Интерактивный портал](https://osint-factory-research.cocmosxx2.chatgpt.site)
@@ -65,3 +67,7 @@
 - [PRISMA 2020](https://doi.org/10.1136/bmj.n71) — прозрачность отбора научных публикаций.
 - [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) — безопасная разработка, управление рисками ИИ.
 - [ТЗ](technical-specification.md) содержит ссылки по месту требований.
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

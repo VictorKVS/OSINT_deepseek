@@ -1,4 +1,7 @@
 # Локальная проверка портала
+
+[Главный README](../../README.md) · [Оглавление проекта](NAVIGATION.md) · [К разделу](README.md) · [Идея](dist/docs/idea.md) · [Product Manager](product-manager/README.md)
+
 Дата: 15.12.2026.
 - Node.js syntax checks for dist/app.js and dist/data.js: pass.
 - Managed browser: overview and diagrams loaded; visual inspection desktop pass.
@@ -40,3 +43,7 @@ Limits: browser checks cover selected desktop use cases only; no comprehensive m
 - Регрессия коммерческого раздела: 14 assertions PASS; арсенала: 18 assertions PASS.
 - Browser preview: ТЗ отобразилось, 67/67; запрос FR-038 — 1/67, профиль этапа M1 — 24/67, переход в раздел арсенала работает.
 - ZIP test: PASS. Проверки относятся только к документации и статическому порталу; ни один тест целевой поисковой системы не выполнен.
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](NAVIGATION.md) · [На главную](../../README.md)

@@ -1,5 +1,7 @@
 # OSF-PM-06 — Исследование реальных закупок v0.2
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Срез:** 15.12.2026. **Статус:** исследование, подтверждение вторичными карточками.
 
 [Индекс](README.md) · [Интерактивный портал](https://osint-factory-research.cocmosxx2.chatgpt.site/#procurement) · [Сегментация](segments.md) · [Экономика](economy.md) · [Рынок труда](market.md)
@@ -40,3 +42,7 @@
 ## Реестр данных
 
 [procurement.csv](procurement.csv) · [segment-assumptions.csv](segment-assumptions.csv)
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

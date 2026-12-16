@@ -1,5 +1,7 @@
 # Финансовая модель OSF-PM-09/12
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Дата:** 15.12.2026 · **Статус:** проект / исследование.
 
 [Индекс документов](README.md) · [Интерактивный портал](https://osint-factory-research.cocmosxx2.chatgpt.site)
@@ -39,3 +41,7 @@
 - [Инженерный план](roadmap.md)
 - [Научные источники и реестр доказательств](sources.md)
 - [Дневник разработчика](diary.md)
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

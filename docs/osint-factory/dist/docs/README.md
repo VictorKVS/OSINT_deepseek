@@ -1,5 +1,7 @@
 # OSINT Factory — инженерное досье
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](../../README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **15 декабря 2026. Стадия: Product Discovery.**
 
 [Портал](https://osint-factory-research.cocmosxx2.chatgpt.site) · [OSINT_deepseek](https://github.com/VictorKVS/OSINT_deepseek) · [OSINT_TRICOLOR](https://github.com/VictorKVS/OSINT_TRICOLOR) · [ALINA](https://github.com/VictorKVS/alina-knowledge-worker).
@@ -60,3 +62,7 @@
 - [OSF-TZ-001 — ТЗ v1.0](technical-specification.md): 53 FR, 14 NFR, 10 логических компонентов, M0–M4 (проект).
 - [RTM, 67 требований](requirements-traceability.csv) · [План приёмки](acceptance-plan.md) · [Портал ТЗ](https://osint-factory-research.cocmosxx2.chatgpt.site/#tz).
 - [Исходное ТЗ агента](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/OSINT_AGENT_TZ_V1.md) — контракт DEV-компонента сбора, не полноценное ТЗ платформы.
+
+---
+
+[Вернуться к разделу](../../README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

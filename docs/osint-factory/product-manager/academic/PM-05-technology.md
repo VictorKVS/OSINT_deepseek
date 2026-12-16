@@ -1,5 +1,7 @@
 # OSF-PM-05 — Технологии, арсенал и make/buy/reuse
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](../../dist/docs/idea.md) · [Product Manager](../README.md)
+
 **Редакция 1.0 · 15.12.2026 · M0 / Product Discovery · 35 кандидатов, квалификация не выполнена**
 
 [Альбом PM](README.md) · [Библиография](bibliography.md) · [ТЗ](../../dist/docs/technical-specification.md) · [Реестр PM](../README.md)
@@ -36,3 +38,9 @@
 | Qualification | Повторный запуск и отчёт, GO/STOP для конкретного профиля |
 
 После эскиза — [смета PM-09](PM-09-capex.md), отдельные ADR для выбора инструментов и авторизация расходов. Ни одна запись не означает допущенный внешний источник.
+
+[← OSF-PM-04 — Конкурентная среда и сравнительное исследование](PM-04-competitors.md) · [OSF-PM-06 — TAM / SAM / SOM, смежные бюджеты →](PM-06-market-size.md)
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

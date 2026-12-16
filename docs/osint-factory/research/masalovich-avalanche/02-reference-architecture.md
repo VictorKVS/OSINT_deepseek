@@ -1,5 +1,7 @@
 # 02. OSF — проект ситуационно-аналитического центра
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](../../dist/docs/idea.md) · [Product Manager](../../product-manager/README.md)
+
 [Альбом](README.md) · [Исследование](01-research.md) · [ТЗ](../../dist/docs/technical-specification.md) · [Квалификация](03-qualification-and-cr.md)
 
 **Статус:** оригинальная концептуальная схема, не реконструкция закрытой архитектуры Avalanche. Источники функциональных абстракций: [авторское описание](https://www.avalanche.vip/papers/2020avl.htm), [Computerworld 2008](https://www.osp.ru/news/articles/2008/36/5355470), [региональный кейс](https://files.data-economy.ru/Reg/RegionCasesR2.pdf#page=9). Основание доказательности — [W3C PROV-O](https://www.w3.org/TR/prov-o/) и [регламент проекта](../../dist/docs/evidence-standard.md).
@@ -65,3 +67,10 @@ flowchart TD
 3. Подключение сторонней готовой системы — не принято: нет квалификации, санкционный и закупочный риск, закрытая архитектура.
 
 Предлагаемое решение OSF-REF-002-D01: реализовать сперва вариант 1 по baseline M1/M2, вариант 2 — оценить позже для M3. Не менять текущую инженерную очередь и расходы без утверждения.
+
+
+[← 01. Андрей Масалович, Avalanche и ситуационные центры](01-research.md) · [03. План квалификации и кандидаты изменений OSF-REF-002 →](03-qualification-and-cr.md)
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

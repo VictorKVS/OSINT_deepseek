@@ -1,5 +1,7 @@
 # OSF-PM-07 — Ценностное предложение и измерение полезности
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](../../dist/docs/idea.md) · [Product Manager](../README.md)
+
 **Редакция 1.0 · 15.12.2026 · M0 / Product Discovery · Value Proposition Canvas; гипотезы**
 
 [Альбом PM](README.md) · [Библиография](bibliography.md) · [ТЗ](../../dist/docs/technical-specification.md) · [Реестр PM](../README.md)
@@ -29,3 +31,9 @@
 ## Проверка с клиентом
 
 [Опросные листы](../interviews/README.md) связывают реальные задачи и оценку 76 карточек ценности с FR/NFR. Пожелания фиксируются в [реестре изменений](../interviews/templates/change-register-template.csv); ещё не согласованные функции остаются гипотезами. Пилот и подтверждение полезности предстоят.
+
+[← OSF-PM-06 — TAM / SAM / SOM, смежные бюджеты](PM-06-market-size.md) · [OSF-PM-08 — Бизнес-модель, тарифы и продажи →](PM-08-business-model.md)
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

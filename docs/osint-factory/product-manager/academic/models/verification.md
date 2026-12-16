@@ -1,5 +1,7 @@
 # OSF-PM-MODEL-TEST-001 — протокол воспроизводимости
 
+[Главный README](../../../../../README.md) · [Оглавление проекта](../../../NAVIGATION.md) · [К разделу](../README.md) · [Идея](../../../dist/docs/idea.md) · [Product Manager](../../README.md)
+
 15.12.2026 · Python 3, стандартная библиотека · запуск на временной копии ровно этих CSV и calculate.py.
 
 [Альбом](../README.md) · [Скрипт](calculate.py) · [Вход WBS](wbs.csv) · [Сценарии](scenarios.csv) · [Помесячный выход](monthly-cashflow.csv)
@@ -19,3 +21,9 @@ investment+20% -273140 31
 discount30% -162388 27
 PASS: 864 monthly field comparisons; WBS, procurement and salary arithmetic
 ```
+
+[← Библиография и нормативно-методическая основа](../bibliography.md)
+
+---
+
+[Вернуться к разделу](../README.md) · [Полное оглавление](../../../NAVIGATION.md) · [На главную](../../../../../README.md)

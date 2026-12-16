@@ -1,5 +1,7 @@
 # Инженерный план
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Дата:** 15.12.2026 · **Статус:** проект / исследование.
 
 [Индекс документов](README.md) · [Интерактивный портал](https://osint-factory-research.cocmosxx2.chatgpt.site)
@@ -85,3 +87,7 @@ GO к продолжению Discovery; отсутствует обоснова�
 ## Профессиональный остов CTI / OSINT-центра
 
 [OSF-CYBERED-001](../../research/cybered/README.md): публичная модель компетенций, цикл аналитики, раздельные режимы TEAM, CORPORATE и PUBLIC-SECTOR, отдельный LAB. [Сценарии квалификации](../../research/cybered/04-qualification.md) · [CR-кандидаты](../../research/cybered/05-requirement-candidates.md). Перед расширением M3/M4 — обследование, оценка применимости НПА, ADR OpenCTI, отдельная WBS и согласование ТЗ/RTM; M1/M2 не расширяются автоматически.
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

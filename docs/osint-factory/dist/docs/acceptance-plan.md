@@ -1,5 +1,7 @@
 # OSF-TZ-TEST-001 — План квалификации и приёмки
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **15.12.2026 · Проект v1.0 · Ни один тест целевой платформы этим документом не выполнен.**
 
 [ТЗ](technical-specification.md) · [RTM](requirements-traceability.csv) · [Арсенал](tool-arsenal-tests.md) · [Коммерческие испытания](commercial-tests.md) · [Person Intelligence](person-intelligence.md) · [Дневник](diary.md).
@@ -41,3 +43,7 @@ M1: все требования M1, E2E-01/02/03, запретный сцена�
 Тест-паспорт: test_id; req_ids; version/commit; environment; input fixture IDs and SHA-256; preconditions; steps; expected; actual; start/end UTC; evidence path/hash; PASS/FAIL/BLOCKED; defect IDs; reviewer. Требуется отдельный реестр дефектов и решение об исправлении/отсрочке; блокирующими являются утечка, обход полномочий, произвольное исполнение, потеря происхождения, ложный статус подключения, запрещённый сбор или экспорт, невозможность восстановления по согласованному профилю. Формальный акт приёмки создаётся после исполнения и проверки доказательств, не сейчас.
 
 [Методология доказательности](evidence-standard.md) · [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final) · [ГОСТ 34.602-2020](https://protect.gost.ru/gost/details/5876f733-ee91-431a-8cb6-9e02ea2436ac).
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

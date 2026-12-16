@@ -1,5 +1,7 @@
 # OSF-PI-001 — Исследования физических лиц (Person Intelligence) v0.1
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Дата:** 15.12.2026 · **Статус:** проектное требование / Discovery.
 
 [Концепция](idea.md) · [Индекс](README.md) · [Доказательность](evidence-standard.md) · [Коммерческая разведка](commercial-intelligence.md) · [Портал](https://osint-factory-research.cocmosxx2.chatgpt.site/#person)
@@ -60,3 +62,7 @@
 ## Системное ТЗ
 
 [OSF-TZ-001 v1.0](technical-specification.md) — общие требования платформы, [RTM](requirements-traceability.csv), [план приёмки](acceptance-plan.md). Предметные документы уточняют требования соответствующего контура; при конфликте требуется согласование и версия.
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

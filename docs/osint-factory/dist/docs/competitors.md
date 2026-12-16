@@ -1,5 +1,7 @@
 # Конкуренты OSF-PM-04
 
+[Главный README](../../../../README.md) · [Оглавление проекта](../../NAVIGATION.md) · [К разделу](README.md) · [Идея](idea.md) · [Product Manager](../../product-manager/README.md)
+
 **Дата:** 15.12.2026 · **Статус:** проект / исследование.
 
 [Индекс документов](README.md) · [Интерактивный портал](https://osint-factory-research.cocmosxx2.chatgpt.site)
@@ -52,3 +54,7 @@
 ## Коммерческий контур
 
 Дополнительные прямые аналоги для отдельного сравнительного исследования: [vidIQ Outliers](https://vidiq.com/features/outliers/), [Semrush market analysis](https://de.semrush.com/solutions/analyze-competitors-market/), [Google Trends](https://support.google.com/trends/answer/4365533). Их функции заявлены поставщиками; не прибавляем к ранее проверенной выборке без ревизии. [Метод и ограничения CI](commercial-intelligence.md).
+
+---
+
+[Вернуться к разделу](README.md) · [Полное оглавление](../../NAVIGATION.md) · [На главную](../../../../README.md)

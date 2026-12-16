@@ -37,6 +37,8 @@
 
 ## Коммерческая разведка
 
+[OSF-BRI — бизнес-угрозы и раннее предупреждение](../../product-manager/business-risk-intelligence/README.md) — отдельная продуктовая линия Discovery; шаблоны, отраслевой пример, требования-кандидаты и источники.
+
 - [OSF-CI-001 — требования и метод](commercial-intelligence.md)
 - [OSF-CI-TEST-001 — квалификация](commercial-tests.md)
 - [Раздел портала](https://osint-factory-research.cocmosxx2.chatgpt.site/#commercial)

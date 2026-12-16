@@ -6,7 +6,7 @@
 
 От исследовательского вопроса — к проверяемым фактам, обоснованным решениям и знаниям для AI-агентов.
 
-[**Описание проекта**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/README.md) · [**Идея**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/idea.md) · [**Product Manager**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/README.md) · [**Все документы**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/NAVIGATION.md) · [**ALINA**](https://github.com/VictorKVS/alina-knowledge-worker) · [**Демонстрационный портал**](https://osint-factory-research.cocmosxx2.chatgpt.site)
+[**Описание проекта**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/README.md) · [**Идея**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/docs/idea.md) · [**Product Manager**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/product-manager/README.md) · [**Бизнес-анализ**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/business-analysis/README.md) · [**Все документы**](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/NAVIGATION.md) · [**ALINA**](https://github.com/VictorKVS/alina-knowledge-worker) · [**Демонстрационный портал**](https://osint-factory-research.cocmosxx2.chatgpt.site)
 
 ![Концептуальная карта источников OSINT Factory](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/dist/assets/research-network.png?raw=true)
 
@@ -52,7 +52,11 @@ flowchart LR
 
 [ALINA Knowledge Studio](https://github.com/VictorKVS/alina-knowledge-worker) — отдельный связанный проект. Передача материалов проектируется через утверждённый Knowledge Gate; интеграция всей платформы пока не продемонстрирована. Ни поиск, ни LLM не утверждают достоверность самостоятельно.
 
-## 04 · Техническое задание и инженерный проект
+## 04 · Бизнес-анализ — полный спектр исследовательских потребностей
+
+**[OSF-BA-001 — открыть бизнес-анализ](https://github.com/VictorKVS/OSINT_deepseek/blob/docs/osint-factory-product-research-v0.1/docs/osint-factory/business-analysis/README.md)**: 36 предметных направлений, 108 примеров задач, 16 общих операций, 26 кандидатных BR, AS-IS/TO-BE, роли, KPI, ограничения и CSV-трассировка PM → BR → FR/NFR. M1/M2 — контролируемый цикл и пилот; дополнительные направления EXT требуют CR. Не подтверждено интервью или испытаниями.
+
+## 05 · Техническое задание и инженерный проект
 
 | Этап | Документы и статус |
 |---|---|
@@ -105,7 +109,7 @@ flowchart LR
 
 </details>
 
-## 05 · Существующий OSINT-агент: DEV v1 и инженерный регламент
+## 06 · Существующий OSINT-агент: DEV v1 и инженерный регламент
 
 > Сведения ниже сохранены из текущей документации действующей инженерной линии, не доказательства готовности всей платформы.
 

@@ -10,10 +10,11 @@
 |---|---|---|
 | 1. Идея | [Паспорт](dist/docs/idea.md) | Согласование целей, пользователей и границ |
 | 2. Продуктовый менеджер | [PM-01…15](product-manager/README.md) | Интервью, аналоги, WBS, экономика, риски, GO/PIVOT/NO-GO; пока GO к Discovery |
-| 3. Системное ТЗ | [OSF-TZ-001](dist/docs/technical-specification.md), [RTM](dist/docs/requirements-traceability.csv) | Проект для согласования, не утверждённые новые требования |
-| 4. Архитектурный проект | [Концептуальный остов](research/masalovich-avalanche/02-reference-architecture.md), [арсенал](dist/docs/tool-arsenal.md) | Детализация C4/UML, ADR, информационные и API-контракты; предстоит для полной платформы |
-| 5. Реализация и квалификация | [План приёмки](dist/docs/acceptance-plan.md), [дорожная карта](dist/docs/roadmap.md) | Реализация по согласованному подмножеству; не выдавать проектные проверки за результаты |
-| 6. Эксплуатация и развитие | [Дневник](dist/docs/diary.md) | Доказательства, обратная связь; промышленная квалификация впереди |
+| 3. Бизнес-анализ | [OSF-BA-001](business-analysis/README.md) | 36 областей, 108 задач, BR и процессы; проект для согласования |
+| 4. Системное ТЗ | [OSF-TZ-001](dist/docs/technical-specification.md), [RTM](dist/docs/requirements-traceability.csv) | Проект для согласования, не утверждённые новые требования |
+| 5. Архитектурный проект | [Концептуальный остов](research/masalovich-avalanche/02-reference-architecture.md), [арсенал](dist/docs/tool-arsenal.md) | Детализация C4/UML, ADR, информационные и API-контракты; предстоит для полной платформы |
+| 6. Реализация и квалификация | [План приёмки](dist/docs/acceptance-plan.md), [дорожная карта](dist/docs/roadmap.md) | Реализация по согласованному подмножеству; не выдавать проектные проверки за результаты |
+| 7. Эксплуатация и развитие | [Дневник](dist/docs/diary.md) | Доказательства, обратная связь; промышленная квалификация впереди |
 
 ## Идея, предмет, регламент и контур проекта
 
@@ -103,6 +104,20 @@
 - [OSF-QL-LAB-001 — Учебно-квалификационный полигон аналитического центра](research/cybered/04-qualification.md)
 - [OSF-CYBERED-CR-001 — Кандидаты изменений ТЗ и реестр решений](research/cybered/05-requirement-candidates.md)
 - [OSF-CYBERED-SOURCES-001 — Реестр проверенных открытых источников](research/cybered/sources.md)
+
+## Бизнес-анализ (проект OSF-BA-001)
+
+- [OSF-BA-001 — Бизнес-анализ универсальной поисково-аналитической платформы](business-analysis/README.md)
+- [01. Бизнес-контекст, цели и участники](business-analysis/01-business-context.md)
+- [02. Таксономия исследовательских задач и предметных профилей](business-analysis/02-search-task-catalog.md)
+- [03. AS-IS / TO-BE, бизнес-процессы и RACI](business-analysis/03-business-processes.md)
+- [04. Кандидатные бизнес-требования и RTM](business-analysis/04-business-requirements.md)
+- [05. Бизнес-ценность, KPI, риски и пилот](business-analysis/05-value-kpi-pilot.md)
+- [06. Источники, область допустимости и границы применения](business-analysis/06-source-and-risk-policy.md)
+- [07. Методологические источники и применимость](business-analysis/sources.md)
+- [search-task-register.csv](business-analysis/search-task-register.csv)
+- [business-requirements.csv](business-analysis/business-requirements.csv)
+- [domain-traceability.csv](business-analysis/domain-traceability.csv)
 
 ## Системное ТЗ, арсенал и испытания
 

@@ -372,4 +372,4 @@ If these questions have no clear answers, the change is not implementation-ready
 ## Академический альбом продукции — дашборд
 [Альбом 50 продуктов](docs/osint-factory/product-manager/academic-album/README.md) · [Том I](docs/osint-factory/product-manager/academic-album/volume-01-corporate-intelligence/README.md) · [Контроль полноты PM](docs/osint-factory/product-manager/academic-album/GATE-PM-001.md) · [Стандарт навигации](docs/osint-factory/product-manager/academic-album/DOC-NAV-001.md)
 
-**4/50 индивидуальных черновиков · 0/50 квалифицированных продуктов.** Discovery; не промышленная готовность.
+**5/50 индивидуальных черновиков · 0/50 квалифицированных продуктов.** Discovery; не промышленная готовность.

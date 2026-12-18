@@ -368,3 +368,8 @@ If these questions have no clear answers, the change is not implementation-ready
 [^pm-prices]: Внешние тарифы, срез 15.12.2026: [Maltego](https://www.maltego.com/pricing/), [Elicit](https://elicit.com/pricing), [Perplexity Pro для личного использования](https://www.perplexity.ai/pro), [Consensus](https://help.consensus.app/en/articles/10087865-subscription-plans). Тарифы разных сегментов не эквивалентны.
 [^pm-cost]: [GAO-20-195G, Cost Estimating and Assessment Guide](https://www.gao.gov/products/gao-20-195g) — WBS, допущения, риски и фактические затраты; [Tavily Pricing](https://www.tavily.com/pricing) — пример стоимости API, не полной себестоимости OSINT Factory.
 [^pm-science]: Müller et al., [Data Quality Challenges in Retrieval-Augmented Generation, ICIS 2025](https://publikationen.bibliothek.kit.edu/en/1000185403) — 16 интервью и 15 измерений качества; полезность раннего контроля данных, не измерение эффекта нашего продукта.
+
+## Академический альбом продукции — дашборд
+[Альбом 50 продуктов](docs/osint-factory/product-manager/academic-album/README.md) · [Том I](docs/osint-factory/product-manager/academic-album/volume-01-corporate-intelligence/README.md) · [Контроль полноты PM](docs/osint-factory/product-manager/academic-album/GATE-PM-001.md) · [Стандарт навигации](docs/osint-factory/product-manager/academic-album/DOC-NAV-001.md)
+
+**3/50 индивидуальных черновиков · 0/50 квалифицированных продуктов.** Discovery; не промышленная готовность.

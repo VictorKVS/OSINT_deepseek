@@ -214,3 +214,5 @@
 **6/50 индивидуальных черновиков · 0/50 квалифицированных продуктов.** Discovery; не промышленная готовность.
 
 Последний паспорт: [PRD-006 — динамическая карта внешних бизнес-рисков](product-manager/academic-album/volume-01-corporate-intelligence/PRD-006.md). Следующий: PRD-007 (PLANNED).
+
+- [OSF-PM-CTI-001 — внешние киберугрозы и применение OSINT](product-manager/CTI_DR_PRACTICE.md) — отдельное дополнение Product Manager.

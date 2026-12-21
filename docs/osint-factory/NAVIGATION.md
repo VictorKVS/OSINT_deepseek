@@ -216,3 +216,5 @@
 Последний паспорт: [PRD-006 — динамическая карта внешних бизнес-рисков](product-manager/academic-album/volume-01-corporate-intelligence/PRD-006.md). Следующий: PRD-007 (PLANNED).
 
 - [OSF-PM-CTI-001 — внешние киберугрозы и применение OSINT](product-manager/CTI_DR_PRACTICE.md) — отдельное дополнение Product Manager.
+
+- [OSF-PM-MR-002 — исследование рынка CTI/DRP, волна 1](product-manager/market-research-cti-2026-12-21.md) — актуальный срез 21.12.2026, маршрут к интервью и пилоту.

@@ -226,3 +226,4 @@
 - [OSF-BA-CHAIN-001 — сквозные бизнес-цепочки](business-analysis/04a-business-chains.md) · [108 задач](business-analysis/task-to-chain.csv) · [50 продуктов](business-analysis/product-to-chain.csv).
 - [OSF-BA-SCHEME-001 — детальные бизнес-схемы, выпуск 01](business-analysis/05a-priority-process-schemes.md): CH-04, CH-06, CH-01; 3/15.
 - [OSF-BA-AI-001 — научно-технологическая разведка AI/DL для FATHER](business-analysis/06a-ai-science-technology-intelligence.md) (CH-09/10, профиль проектирования).
+- [OSF-BA-IDE-001 — интеллектуальный поиск, бизнес-схемы](business-analysis/07a-intelligent-discovery-process.md) · [Дополнение ТЗ](dist/docs/technical-specification-ide.md) · [RTM IDE](dist/docs/requirements-traceability-ide.csv) — 15 способностей, 21 проверка-кандидат.

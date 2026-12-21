@@ -385,3 +385,7 @@ If these questions have no clear answers, the change is not implementation-ready
 ## Практическая монетизация
 
 [Opportunity Intelligence — OSF-PM-OI-001](docs/osint-factory/product-manager/OPPORTUNITY_INTELLIGENCE.md) — поиск оплачиваемых задач, сопоставление с компетенциями и разработками, экономный процесс коммерческой проверки.
+
+## Сквозная бизнес-архитектура
+
+[OSF-BA-CHAIN-001 — 15 цепочек работы](docs/osint-factory/business-analysis/04a-business-chains.md) · [108 задач](docs/osint-factory/business-analysis/task-to-chain.csv) · [50 продуктов](docs/osint-factory/business-analysis/product-to-chain.csv). 90 кандидатных привязок UC, 18 разрывов; не промышленная готовность.

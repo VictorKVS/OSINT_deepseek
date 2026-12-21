@@ -381,3 +381,7 @@ If these questions have no clear answers, the change is not implementation-ready
 [OSF-PM-MR-002 — CTI/DRP, 21.12.2026](docs/osint-factory/product-manager/market-research-cti-2026-12-21.md) — закупки, конкуренты, сегменты, экономика и критерии платного пилота. Статус Discovery; интервью и испытания предстоят.
 
 **Обязательное правило исследований:** [OSF-RESEARCH-001 — живые исследования и первичные доказательства](docs/osint-factory/product-manager/RESEARCH_EVIDENCE_STANDARD.md). Применяется ко всем документам OSINT Factory, включая архитектуру, алгоритмы и экономику.
+
+## Практическая монетизация
+
+[Opportunity Intelligence — OSF-PM-OI-001](docs/osint-factory/product-manager/OPPORTUNITY_INTELLIGENCE.md) — поиск оплачиваемых задач, сопоставление с компетенциями и разработками, экономный процесс коммерческой проверки.

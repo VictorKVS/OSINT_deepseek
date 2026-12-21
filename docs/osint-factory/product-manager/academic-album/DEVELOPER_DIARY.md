@@ -35,3 +35,6 @@
 
 ## 21.12.2026 — OSF-BA-CHAIN-001
 Добавлены [схемы](../../business-analysis/04a-business-chains.md), коммит [328ef68](https://github.com/VictorKVS/OSINT_deepseek/commit/328ef6890cd8e24e1f8ad91fd25c75a8a368ceed), [матрица UC](../../business-analysis/task-to-chain.csv), [матрица PRD](../../business-analysis/product-to-chain.csv). Проверены 108/108 уникальных UC, 50/50 PRD, существование ссылочных BR/FR, зафиксированы 18 GAP. Рендер Mermaid, семантическая проверка и испытания NOT RUN. Код не изменён. Следующий шаг — экспертная ревизия цепочек, GAP и детальные контракты.
+
+## 21.12.2026 — OSF-BA-SCHEME-001
+Добавлен [альбом](../../business-analysis/05a-priority-process-schemes.md), коммиты [c4d6e88](https://github.com/VictorKVS/OSINT_deepseek/commit/c4d6e88e432c9ead9c4eea54b95334f8a00ff076), [7858d3e](https://github.com/VictorKVS/OSINT_deepseek/commit/7858d3e50b7884760745c8654dd633ced62ffbab). 3/15 схем детализированы; 19 проверок-кандидатов. Сверены UC/FR и исходные стадии по CSV; программные тесты, формальная BPMN-валидация и визуальный рендер NOT RUN. Код, зависимости, baseline и матрицы UC/PRD не изменены. Следом CH-02/03/05.

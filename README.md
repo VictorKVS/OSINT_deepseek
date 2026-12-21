@@ -389,3 +389,7 @@ If these questions have no clear answers, the change is not implementation-ready
 ## Сквозная бизнес-архитектура
 
 [OSF-BA-CHAIN-001 — 15 цепочек работы](docs/osint-factory/business-analysis/04a-business-chains.md) · [108 задач](docs/osint-factory/business-analysis/task-to-chain.csv) · [50 продуктов](docs/osint-factory/business-analysis/product-to-chain.csv). 90 кандидатных привязок UC, 18 разрывов; не промышленная готовность.
+
+## Детализация бизнес-схем
+
+[Альбом OSF-BA-SCHEME-001 — выпуск 01](docs/osint-factory/business-analysis/05a-priority-process-schemes.md): CH-04 заказы, CH-06 утечки, CH-01 доказательства. 3/15 детализированы; квалификация предстоит.

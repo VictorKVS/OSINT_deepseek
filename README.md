@@ -393,3 +393,7 @@ If these questions have no clear answers, the change is not implementation-ready
 ## Детализация бизнес-схем
 
 [Альбом OSF-BA-SCHEME-001 — выпуск 01](docs/osint-factory/business-analysis/05a-priority-process-schemes.md): CH-04 заказы, CH-06 утечки, CH-01 доказательства. 3/15 детализированы; квалификация предстоит.
+
+## Научно-технологическая разведка AI/DL
+
+[OSF-BA-AI-001](docs/osint-factory/business-analysis/06a-ai-science-technology-intelligence.md) — сквозной профиль OSINT → ALINA → FATHER, научные источники, десять тематических областей, план пилота.

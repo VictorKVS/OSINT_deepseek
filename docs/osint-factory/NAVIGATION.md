@@ -222,3 +222,5 @@
 - [OSF-RESEARCH-001 — стандарт живых исследований и первичных доказательств](product-manager/RESEARCH_EVIDENCE_STANDARD.md) — обязательный контроль для всех исследований и паспортов.
 
 - [OSF-PM-OI-001 — разведка возможностей и поиск заказов](product-manager/OPPORTUNITY_INTELLIGENCE.md) — самостоятельное направление практической монетизации.
+
+- [OSF-BA-CHAIN-001 — сквозные бизнес-цепочки](business-analysis/04a-business-chains.md) · [108 задач](business-analysis/task-to-chain.csv) · [50 продуктов](business-analysis/product-to-chain.csv).

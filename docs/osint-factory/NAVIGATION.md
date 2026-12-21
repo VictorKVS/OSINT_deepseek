@@ -218,3 +218,5 @@
 - [OSF-PM-CTI-001 — внешние киберугрозы и применение OSINT](product-manager/CTI_DR_PRACTICE.md) — отдельное дополнение Product Manager.
 
 - [OSF-PM-MR-002 — исследование рынка CTI/DRP, волна 1](product-manager/market-research-cti-2026-12-21.md) — актуальный срез 21.12.2026, маршрут к интервью и пилоту.
+
+- [OSF-RESEARCH-001 — стандарт живых исследований и первичных доказательств](product-manager/RESEARCH_EVIDENCE_STANDARD.md) — обязательный контроль для всех исследований и паспортов.

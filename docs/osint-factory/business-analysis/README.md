@@ -34,3 +34,5 @@ OSINT Factory — универсальная система поиска, исс
 [OSF-BA-CHAIN-001](04a-business-chains.md) — 15 предметных цепочек на основе BP-01–10. [108 UC → CH → PRD](task-to-chain.csv) · [50 PRD → CH → G / MET / ECO](product-to-chain.csv). 90 кандидатных соответствий, 18 GAP; квалификация предстоит.
 
 [Детальный альбом OSF-BA-SCHEME-001, выпуск 01](05a-priority-process-schemes.md) — роли, операции, развилки, PRD/BR/FR, метрики, проверки для CH-04/06/01; 3/15, PROPOSED.
+
+[OSF-BA-AI-001](06a-ai-science-technology-intelligence.md) — предметная детализация CH-09/10: AI/DL, источники, исследовательский протокол, контракты-кандидаты и доказательная поставка в ALINA/FATHER.

@@ -36,3 +36,5 @@ OSINT Factory — универсальная система поиска, исс
 [Детальный альбом OSF-BA-SCHEME-001, выпуск 01](05a-priority-process-schemes.md) — роли, операции, развилки, PRD/BR/FR, метрики, проверки для CH-04/06/01; 3/15, PROPOSED.
 
 [OSF-BA-AI-001](06a-ai-science-technology-intelligence.md) — предметная детализация CH-09/10: AI/DL, источники, исследовательский протокол, контракты-кандидаты и доказательная поставка в ALINA/FATHER.
+
+[OSF-BA-IDE-001 — интеллектуальный поиск]( 07a-intelligent-discovery-process.md ) — сквозные схемы BP-01–10, все 15 CH, восстановление первоисточника, кейс «49%», [дополнение ТЗ](../dist/docs/technical-specification-ide.md). CR-IDE-001 PROPOSED; 26 BR не переписаны.

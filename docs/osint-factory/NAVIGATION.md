@@ -224,3 +224,4 @@
 - [OSF-PM-OI-001 — разведка возможностей и поиск заказов](product-manager/OPPORTUNITY_INTELLIGENCE.md) — самостоятельное направление практической монетизации.
 
 - [OSF-BA-CHAIN-001 — сквозные бизнес-цепочки](business-analysis/04a-business-chains.md) · [108 задач](business-analysis/task-to-chain.csv) · [50 продуктов](business-analysis/product-to-chain.csv).
+- [OSF-BA-SCHEME-001 — детальные бизнес-схемы, выпуск 01](business-analysis/05a-priority-process-schemes.md): CH-04, CH-06, CH-01; 3/15.

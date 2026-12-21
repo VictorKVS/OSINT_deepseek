@@ -375,3 +375,7 @@ If these questions have no clear answers, the change is not implementation-ready
 **6/50 индивидуальных черновиков · 0/50 квалифицированных продуктов.** Discovery; не промышленная готовность.
 
 Последний паспорт: [PRD-006 — динамическая карта внешних бизнес-рисков](docs/osint-factory/product-manager/academic-album/volume-01-corporate-intelligence/PRD-006.md). Следующий: PRD-007 (PLANNED).
+
+## Текущее исследование рынка продукта
+
+[OSF-PM-MR-002 — CTI/DRP, 21.12.2026](docs/osint-factory/product-manager/market-research-cti-2026-12-21.md) — закупки, конкуренты, сегменты, экономика и критерии платного пилота. Статус Discovery; интервью и испытания предстоят.

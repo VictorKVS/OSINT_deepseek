@@ -397,3 +397,7 @@ If these questions have no clear answers, the change is not implementation-ready
 ## Научно-технологическая разведка AI/DL
 
 [OSF-BA-AI-001](docs/osint-factory/business-analysis/06a-ai-science-technology-intelligence.md) — сквозной профиль OSINT → ALINA → FATHER, научные источники, десять тематических областей, план пилота.
+
+## Интеллектуальный поиск по неполным сведениям
+
+[OSF-BA-IDE-001 — бизнес-схемы](docs/osint-factory/business-analysis/07a-intelligent-discovery-process.md) · [OSF-TZ-IDE-001 — дополнение ТЗ](docs/osint-factory/dist/docs/technical-specification-ide.md) · [RTM IDE](docs/osint-factory/dist/docs/requirements-traceability-ide.csv). SEARCH-01–15: от фрагментарного запроса до доказательной идентификации или unknown; 21 требование/тест-кандидат, CR-IDE-001 PROPOSED. Не изменяет исходные 53 FR/14 NFR.

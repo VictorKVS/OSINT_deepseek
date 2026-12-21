@@ -38,3 +38,6 @@
 
 ## 21.12.2026 — OSF-BA-SCHEME-001
 Добавлен [альбом](../../business-analysis/05a-priority-process-schemes.md), коммиты [c4d6e88](https://github.com/VictorKVS/OSINT_deepseek/commit/c4d6e88e432c9ead9c4eea54b95334f8a00ff076), [7858d3e](https://github.com/VictorKVS/OSINT_deepseek/commit/7858d3e50b7884760745c8654dd633ced62ffbab). 3/15 схем детализированы; 19 проверок-кандидатов. Сверены UC/FR и исходные стадии по CSV; программные тесты, формальная BPMN-валидация и визуальный рендер NOT RUN. Код, зависимости, baseline и матрицы UC/PRD не изменены. Следом CH-02/03/05.
+
+## 21.12.2026 — OSF-BA-AI-001
+Создан [профиль](../../business-analysis/06a-ai-science-technology-intelligence.md), [коммит 5195098](https://github.com/VictorKVS/OSINT_deepseek/commit/51950981e2bada61d027cefa0ce2bfbcf6821e0e): 10 тематических профилей, операции AI01–13, 7 проверенных открытых фрагментов источников, 10 тестов-кандидатов, пример поиска и пакет знаний. UC/FR сверены с task-to-chain.csv; код, ТЗ, матрицы не изменены. NOT RUN; API источников не испытаны, библиография не систематический обзор. Следующий шаг — ручной ResearchRequest для одного агента.

@@ -66,3 +66,5 @@
 [Главная](../../../../README.md) · [Том I](volume-01-corporate-intelligence/README.md) · [GATE-PM-001](GATE-PM-001.md) · [DOC-NAV-001](DOC-NAV-001.md)
 
 Черновики: 6/50 (12%); квалификация: 0/50. Остальные тома продукции — PLANNED.
+
+[Сквозные бизнес-цепочки](../../business-analysis/04a-business-chains.md) · [Матрица всех 50 PRD](../../business-analysis/product-to-chain.csv) · [Матрица 108 задач](../../business-analysis/task-to-chain.csv). Привязка не меняет статус индивидуальных паспортов (6/50, квалификация 0/50).

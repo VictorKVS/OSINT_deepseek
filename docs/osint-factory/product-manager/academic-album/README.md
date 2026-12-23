@@ -68,3 +68,7 @@
 Черновики: 6/50 (12%); квалификация: 0/50. Остальные тома продукции — PLANNED.
 
 [Сквозные бизнес-цепочки](../../business-analysis/04a-business-chains.md) · [Матрица всех 50 PRD](../../business-analysis/product-to-chain.csv) · [Матрица 108 задач](../../business-analysis/task-to-chain.csv). Привязка не меняет статус индивидуальных паспортов (6/50, квалификация 0/50).
+
+## Коммерческая квалификация — 23.12.2026
+
+[Матрица экономической приоритизации 50 PRD](volume-08-economics/PRODUCT_ECONOMIC_PRIORITY.csv) · [FATHER экономические цели и правила](volume-08-economics/ECONOMIC_GOALS.md) · [PM-14 риски](../academic/PM-14-risks.md) · [PM-15 критерии оплачиваемого пилота](../academic/PM-15-decision.md). P1 11, P2 25, P3 12, INTERNAL 2 — исследовательская очередность, не готовность/рейтинг доходности. Статус паспортов 6/50 DRAFT, 0/50 QUALIFIED не изменён.
